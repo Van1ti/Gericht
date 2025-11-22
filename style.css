@@ -1,0 +1,676 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Upright:wght@300;400;500;600;700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0C0B08;
+  text-decoration: none;
+}
+
+.header_top {
+  width: 100%;
+  max-width: 1680px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+.header_top--title {
+  font-family: Cormorant Upright;
+  font-weight: 700;
+  font-size: 44px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-align: center;
+  text-transform: uppercase;
+  color: #FFFFFF;
+}
+.header_top--container {
+  width: 100%;
+  max-width: 409px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header_top--container--link {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+.header_top--box {
+  width: 364px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header_top--box--login {
+  font-family: Open Sans;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 5%;
+  text-transform: capitalize;
+  color: #FFFFFF;
+}
+.header_top--box--book {
+  font-family: Open Sans;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 5%;
+  text-transform: capitalize;
+  color: #FFFFFF;
+}
+.header_bottom {
+  width: 100%;
+  margin: 0 auto;
+  max-width: 1680px;
+  padding-top: 48px;
+  position: relative;
+}
+.header_bottom--vertical {
+  position: absolute;
+  left: -70px;
+  top: 394px;
+  rotate: -90deg;
+  width: 161px;
+  display: flex;
+  justify-content: space-between;
+}
+.header_bottom--vertical--p {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #FFFFFF;
+}
+.header_bottom--container {
+  width: 100%;
+  max-width: 1300px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+}
+.header_bottom--container--new--subtitle {
+  font-family: Cormorant Upright;
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #FFFFFF;
+  margin-bottom: 8px;
+}
+.header_bottom--container--new--title {
+  font-family: Cormorant Upright;
+  font-weight: 700;
+  font-size: 90px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #DCCA87;
+  width: 453px;
+  margin-top: 8px;
+  margin-bottom: 32px;
+}
+.header_bottom--container--new--text {
+  color: #AAAAAA;
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  width: 453px;
+  margin-bottom: 32px;
+}
+.header_bottom--container--new--btn {
+  font-family: Cormorant Upright;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #0C0B08;
+  background-color: #DCCA87;
+  padding: 8px 32px 8px 32px;
+  cursor: pointer;
+}
+.header_scroll {
+  width: 100%;
+  max-width: 1680px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: flex-end;
+  align-items: last baseline;
+  gap: 721px;
+  margin-bottom: 113px;
+}
+.header_scroll--slider {
+  font-family: Cormorant;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #FFFFFF;
+}
+.header_scroll--slider span {
+  color: #DCCA87;
+  font-family: Open Sans;
+}
+.header_scroll--move {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+.header_scroll--move--p {
+  font-family: Cormorant Upright;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  text-transform: uppercase;
+  color: #DCCA87;
+}
+
+.main {
+  background-image: url(./img/wave-gericht.svg);
+  background-repeat: no-repeat;
+  padding-top: 33.5px;
+}
+.main .knife {
+  width: 100%;
+  max-width: 1920px;
+  background-image: url(./img/knife-bg-gericht.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 120px;
+  padding-bottom: 136px;
+}
+.main .knife_box--left {
+  width: 523px;
+  text-align: right;
+  margin-right: 74px;
+}
+.main .knife_box--left--h {
+  font-family: Cormorant Upright;
+  font-weight: 600;
+  font-size: 64px;
+  line-height: 130%;
+  letter-spacing: 3%;
+  text-align: right;
+  text-transform: capitalize;
+  color: #DCCA87;
+  margin-bottom: 8px;
+}
+.main .knife_box--left--p {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  text-align: right;
+  color: #AAAAAA;
+  margin-top: 32px;
+  margin-bottom: 32px;
+  text-align: right;
+}
+.main .knife_box--left--btn {
+  font-family: Cormorant Upright;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #0C0C0C;
+  background-color: #DCCA87;
+  cursor: pointer;
+  padding: 8px 32px 8px 32px;
+  border: none;
+}
+.main .knife_box--right {
+  width: 523px;
+  text-align: left;
+  margin-left: 96px;
+}
+.main .knife_box--right--h {
+  font-family: Cormorant Upright;
+  font-weight: 600;
+  font-size: 64px;
+  line-height: 130%;
+  letter-spacing: 3%;
+  text-align: left;
+  text-transform: capitalize;
+  color: #DCCA87;
+  margin-bottom: 8px;
+}
+.main .knife_box--right--img {
+  rotate: -180deg;
+}
+.main .knife_box--right--p {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  text-align: right;
+  color: #AAAAAA;
+  margin-top: 32px;
+  margin-bottom: 32px;
+  text-align: left;
+}
+.main .knife_box--right--btn {
+  font-family: Cormorant Upright;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #0C0C0C;
+  background-color: #DCCA87;
+  cursor: pointer;
+  padding: 8px 32px 8px 32px;
+  border: none;
+}
+.main .selector {
+  width: 100%;
+  max-width: 1920px;
+  padding-top: 157px;
+  padding-bottom: 152px;
+  position: relative;
+}
+.main .selector_img {
+  position: absolute;
+  right: 151px;
+  top: -17px;
+}
+.main .selector_container {
+  width: 1364px;
+  background-color: #0C0C0C;
+  margin: 0 auto;
+  border: 1px solid rgba(220, 202, 135, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.main .selector_container--subtitle {
+  font-family: Cormorant Upright;
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #FFFFFF;
+  margin-top: 48px;
+  margin-bottom: 8px;
+}
+.main .selector_container--spoon {
+  rotate: -180deg;
+  margin-bottom: 8px;
+}
+.main .selector_container--h {
+  font-family: Cormorant Upright;
+  font-weight: 600;
+  font-size: 64px;
+  line-height: 130%;
+  letter-spacing: 3%;
+  text-align: center;
+  text-transform: capitalize;
+  color: #DCCA87;
+  margin-bottom: 64px;
+}
+.main .selector_container--booking {
+  width: 1300px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 64px;
+}
+.main .selector_container--booking--select {
+  border: 1px solid #F5EFDB;
+  background-color: #0C0C0C;
+  width: 412px;
+  font-family: Cormorant Upright;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #AAAAAA;
+  padding: 16px;
+}
+.main .selector_container--btn {
+  font-family: Cormorant Upright;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #0C0C0C;
+  background-color: #DCCA87;
+  border: none;
+  padding: 8px 32px 8px 32px;
+  margin-bottom: 48px;
+  cursor: pointer;
+}
+.main .glass {
+  position: relative;
+  width: 100%;
+  max-width: 1920px;
+  padding-bottom: 262px;
+  padding-top: 20px;
+  background-image: url(./img/glass-bg-gericht.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.main .glass_img {
+  position: absolute;
+  left: 145px;
+}
+.main .glass_nav {
+  margin-left: 145px;
+  padding-top: 293px;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+.main .glass_nav--link {
+  position: relative;
+  font-family: Cormorant Upright;
+  font-weight: 600;
+  font-size: 64px;
+  line-height: 130%;
+  letter-spacing: 3%;
+  text-decoration-thickness: 0%;
+  color: #FFFFFF;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.main .glass_nav--link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 4px;
+  background: #FFFFFF;
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+.main .glass_nav--link:hover {
+  color: #FFFFFF;
+}
+.main .glass_nav--link:hover::after {
+  width: 400px;
+}
+.main .glass_nav .active {
+  color: #FFFFFF;
+}
+.main .glass_nav .active::after {
+  width: 400px;
+}
+.main .special {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  padding-top: 152px;
+  padding-bottom: 152px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.main .special_subtitle {
+  font-family: Cormorant Upright;
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #FFFFFF;
+  margin-bottom: 8px;
+}
+.main .special_spoon {
+  rotate: -180deg;
+  margin-bottom: 8px;
+}
+.main .special_title {
+  font-family: Cormorant Upright;
+  font-weight: 600;
+  font-size: 64px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-align: center;
+  text-transform: capitalize;
+  color: #DCCA87;
+  margin-bottom: 64px;
+}
+.main .special_container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  margin-bottom: 64px;
+}
+.main .special_container--left--h {
+  font-family: Cormorant Upright;
+  font-weight: 600;
+  font-size: 45px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-align: center;
+  text-transform: capitalize;
+  color: #FFFFFF;
+  margin-bottom: 48px;
+}
+.main .special_container--left--box {
+  width: 412px;
+  margin-bottom: 40px;
+}
+.main .special_container--left--box--top {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-bottom: 8px;
+}
+.main .special_container--left--box--top--food {
+  font-family: Cormorant Upright;
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #DCCA87;
+  width: 192px;
+}
+.main .special_container--left--box--top--price {
+  font-family: Cormorant Upright;
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-align: center;
+  text-transform: capitalize;
+  color: #FFFFFF;
+}
+.main .special_container--left--box--type {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  text-align: center;
+  color: #AAAAAA;
+  text-align: left;
+}
+.main .special_container--right--h {
+  font-family: Cormorant Upright;
+  font-weight: 600;
+  font-size: 45px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-align: center;
+  text-transform: capitalize;
+  color: #FFFFFF;
+  margin-bottom: 48px;
+}
+.main .special_container--right--box {
+  width: 412px;
+  margin-bottom: 40px;
+}
+.main .special_container--right--box--top {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-bottom: 8px;
+}
+.main .special_container--right--box--top--food {
+  font-family: Cormorant Upright;
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #DCCA87;
+  width: 192px;
+}
+.main .special_container--right--box--top--price {
+  font-family: Cormorant Upright;
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-align: center;
+  text-transform: capitalize;
+  color: #FFFFFF;
+}
+.main .special_container--right--box--type {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  text-align: center;
+  color: #AAAAAA;
+  text-align: left;
+}
+.main .special_btn {
+  font-family: Cormorant Upright;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #0C0C0C;
+  background-color: #DCCA87;
+  padding: 8px 32px 8px 32px;
+  border: none;
+  cursor: pointer;
+}
+.main .chef {
+  width: 100%;
+  max-width: 1920px;
+  background-image: url(./img/chef-bg-gericht.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  margin: 0 auto;
+  padding-top: 128px;
+  padding-bottom: 128px;
+  display: flex;
+  gap: 96px;
+  align-items: center;
+  justify-content: center;
+}
+.main .chef_container {
+  width: 570px;
+  display: flex;
+  flex-direction: column;
+  align-items: baseline;
+}
+.main .chef_container--subtitle {
+  font-family: Cormorant Upright;
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #FFFFFF;
+  margin-bottom: 8px;
+}
+.main .chef_container--img {
+  rotate: -180deg;
+  margin-bottom: 8px;
+}
+.main .chef_container--title {
+  font-family: Cormorant Upright;
+  font-weight: 600;
+  font-size: 64px;
+  line-height: 130%;
+  letter-spacing: 3%;
+  text-transform: capitalize;
+  color: #DCCA87;
+  margin-bottom: 64px;
+}
+.main .chef_container--text {
+  width: 563px;
+  margin-bottom: 64px;
+}
+.main .chef_container--text--top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.main .chef_container--text--top_img {
+  text-align: left;
+}
+.main .chef_container--text--top--p {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #AAAAAA;
+}
+.main .chef_container--text--p {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #AAAAAA;
+}
+.main .chef_container--box {
+  margin-bottom: 64px;
+}
+.main .chef_container--box--name {
+  font-family: Cormorant Upright;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #DCCA87;
+  margin-bottom: 8px;
+}
+.main .chef_container--box--job {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #AAAAAA;
+}/*# sourceMappingURL=style.css.map */
